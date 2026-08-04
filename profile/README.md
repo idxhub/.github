@@ -25,7 +25,7 @@
 
 ---
 
-### Build &nbsp;·&nbsp; Learn &nbsp;·&nbsp; Impact
+### Build &nbsp;·&nbsp; Meet &nbsp;·&nbsp; Grow
 
 IDxHub brings students, developers, engineers, mentors, and technology enthusiasts together to turn ideas into practical, open projects for communities across Africa.
 
